@@ -10,7 +10,7 @@
 
 [![Deploy](https://github.com/sharatvikas/ninefold/actions/workflows/deploy.yml/badge.svg)](https://github.com/sharatvikas/ninefold/actions/workflows/deploy.yml)
 ![Tickets](https://img.shields.io/badge/tickets-51-b5523b)
-![Tests](https://img.shields.io/badge/tests-373%20passing-2b6cb0)
+![Tests](https://img.shields.io/badge/tests-489%20passing-2b6cb0)
 ![No install](https://img.shields.io/badge/install-none-8b5a2b)
 ![Hosting cost](https://img.shields.io/badge/hosting-%240-27ae60)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Canvas%202D-3178c6?logo=typescript&logoColor=white)
@@ -19,7 +19,7 @@
 
 <sub>↑ A real ticket, start to finish: walk the town → the build train has derailed → <b>find the cause</b> in the build log → <b>change</b> the parts list → <b>verify</b>: every station passes and the train leaves → before/after recap with the real <code>package.json</code> fix.</sub>
 
-**[▶ Play now](https://sharatvikas.github.io/ninefold/)** · [Why Ninefold?](#-why-ninefold) · [How a ticket works](#-how-a-ticket-works) · [Screenshots](#-screenshots) · [All 51 tickets](#%EF%B8%8F-the-town-8-districts--51-tickets) · [Glossary](#-glossary) · [Run it locally](#-run-it-on-your-own-computer)
+**[▶ Play now](https://sharatvikas.github.io/ninefold/)** · [Why Ninefold?](#-why-ninefold) · [How a ticket works](#-how-a-ticket-works) · [Lantern Meadow](#-between-tickets-lantern-meadow) · [Screenshots](#-screenshots) · [All 51 tickets](#%EF%B8%8F-the-town-8-districts--51-tickets) · [Glossary](#-glossary) · [Run it locally](#-run-it-on-your-own-computer)
 
 </div>
 
@@ -76,11 +76,28 @@ flowchart LR
 
 ---
 
+## 🎣 Between tickets: Lantern Meadow
+
+Ninefold is a town to wander, not only a queue of tickets. East of the Watchtower, Lantern Meadow has things to do whenever you want a break, and each one slips in a small real-world idea.
+
+| Activity | Where | How it plays |
+|---|---|---|
+| **🎣 Fishing** | Any bank of the meadow pond or the sea | Cast, wait for the bobber to dip, then strike and reel by stopping the marker in the green. 12 fish, some only at night: the Packet Perch, Ping Pike, Latency Eel, Midnight Kraken and more. |
+| **🦋 Bug catching** | The long grass | Swing your net. 5 bugs that each move their own way: the Heisenbug Moth vanishes while you move, the Off-by-one Beetle always hops one step away. |
+| **✉ Letter Run** | The red postbox by the Post Office | Deliver letters to four doors against the clock for a bronze, silver or gold time. |
+| **🐈 The town cat** | The square below Town Hall | Pet it. That's it. |
+| **⛲ Fountain** | The meadow | Toss a coin for an on-call wish ("May your deploys be boring"). |
+| **✦ Curios** | Hidden around town | 8 sparkles, each with a short story (the moth in the Harvard Mark II, the rubber duck). |
+
+Press <kbd>J</kbd> (or the **J · JOURNAL** button) to see your catches, your best Letter Run time and the curios you've found. The clock in the corner runs a day and night cycle, which is when the night-only fish and bugs come out.
+
+---
+
 ## 📸 Screenshots
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/town.jpg" alt="The town of Ninefold"><br><b>The town.</b> Walk around, step inside any door showing a <code>!</code> and talk across the counter; smoke means an incident.</td>
+<td width="50%"><img src="docs/screenshots/town.jpg" alt="The town of Ninefold"><br><b>The town.</b> Walk around (or tap where to go), step inside any door showing a <code>!</code> and talk across the counter; smoke means an incident.</td>
 <td width="50%"><img src="docs/screenshots/avatar.jpg" alt="Avatar creator"><br><b>Make your on-call engineer.</b> 6 presets plus skin, hair, hats, outfit and name.</td>
 </tr>
 <tr>
@@ -274,23 +291,27 @@ Stop it with <kbd>Ctrl</kbd>+<kbd>C</kbd>. Want to change the game? Use `npm run
 | Key | Action |
 |---|---|
 | <kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> / <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> | Walk |
-| <kbd>E</kbd> / <kbd>Space</kbd> | Talk, go through a door, advance dialogue |
+| Click or tap the ground | Walk there. Drag your finger to steer. |
+| Click or tap a person, door or thing | Walk over and talk, go inside, or use it (fish, net, pet, wish) |
+| <kbd>E</kbd> / <kbd>Space</kbd> | Talk, go through a door, use what's in front of you, advance dialogue |
+| <kbd>E</kbd> or a tap anywhere | Strike when a fish bites, then stop the marker in the green |
 | <kbd>Q</kbd> | Ticket list: replay finished tickets, **⇄ Save code**, **↺ Reset progress** |
+| <kbd>J</kbd> | Journal: fish, bugs, Letter Run best time, curios |
 | <kbd>1</kbd>–<kbd>6</kbd> | Switch tools inside a ticket |
-| <kbd>Esc</kbd> | Leave a ticket (press twice once you've started) |
+| <kbd>Esc</kbd> | Leave a ticket (press twice once you've started), or close the ticket list or journal |
 | <kbd>Tab</kbd> + <kbd>Enter</kbd>/<kbd>Space</kbd> | Play entirely by keyboard |
-| **👤 AVATAR** button | Change your look and name |
+| **👤** button | Change your look and name |
 | Click the strips over a ticket's scene | Show or hide the ticket's diagram and status board. They tuck away by themselves once you've had time to read them, and pop back open when your fix is being checked. |
 
-Touch screens get an on-screen pad. It's a wide-screen game, so on a phone, turn it sideways. A tablet or computer is best.
+**On a phone or tablet,** tap where you want to walk; there are no on-screen arrows. An **E** button is there too, if you prefer it. It's a wide-screen game, so turn a phone sideways. A tablet or computer is best.
 
 Found a ticket confusing or wrong? Every recap has a **💬 Tell me** link that opens a pre-filled issue for that ticket.
 
 <details>
 <summary><b>Saves, offline play & troubleshooting</b></summary>
 
-- **Saves** live in your browser (localStorage), per web address. No account, nothing sent anywhere. Different browsers, private windows and different ports each have their own save. **Reset progress** (in <kbd>Q</kbd>) clears tickets and Trust but keeps your avatar.
-- **Moving to another device:** <kbd>Q</kbd> → **⇄ Save code** gives you a code starting with `NF1-`. Paste it into Ninefold on the other browser or device to carry on there. The code holds only your closed tickets, Trust and avatar, and it never leaves your clipboard.
+- **Saves** live in your browser (localStorage), per web address. No account, nothing sent anywhere. Different browsers, private windows and different ports each have their own save. **Reset progress** (in <kbd>Q</kbd>) clears tickets, Trust and curios but keeps your avatar and your journal of catches.
+- **Moving to another device:** <kbd>Q</kbd> → **⇄ Save code** gives you a code starting with `NF1-`. Paste it into Ninefold on the other browser or device to carry on there. The code holds only your progress (closed tickets, Trust, avatar, curios and journal), and it never leaves your clipboard.
 - **Offline:** after `npm install` the game works without internet; only the pixel font comes from Google Fonts (with a fallback).
 - **Don't open `dist/index.html` directly.** Browsers block modules on `file://`; use `npm run play` or any static server (`npx serve dist`).
 
@@ -304,7 +325,7 @@ Found a ticket confusing or wrong? Every recap has a **💬 Tell me** link that 
 
 ### 🌐 Host your own copy for free
 
-The build is ~300 KB of static files (≈100 KB compressed), with no server or database, so hosting can't run up a bill.
+The build is ~430 KB of static files (≈155 KB compressed), with no server or database, so hosting can't run up a bill.
 
 | Option | Cost | How |
 |---|---|---|
@@ -332,11 +353,12 @@ flowchart TB
         Loop --> Level["SpecScene / IncidentScene · levels/"]
         Level --> Specs["51 ticket specs · levels/content/"]
         Level --> Term["Simulated terminal · levels/terminal.ts"]
+        Town --> Meadow["Lantern Meadow pastimes · world/PastimeRuntime.ts"]
         Town --> Art["Procedural pixel art<br/>Canvas 2D at screen resolution"]
         Level --> Art
-        Town --> UI["DOM overlay UI<br/>dialogue · HUD · tickets · avatar"]
+        Town --> UI["DOM overlay UI<br/>dialogue · HUD · tickets · journal · avatar"]
         Level --> UI
-        UI --> Save[("localStorage<br/>save + avatar")]
+        UI --> Save[("localStorage<br/>save · avatar · journal")]
     end
     GH["GitHub Actions<br/>test → build"] --> Pages["GitHub Pages<br/>static files"] --> Browser
 ```
@@ -344,7 +366,7 @@ flowchart TB
 - **Stack:** TypeScript + Vite + plain Canvas 2D (no game engine) + Vitest. No runtime dependencies.
 - **Art:** every sprite, building and scene is drawn in code at your screen's real resolution, so it's sharp on any display.
 - **Tickets are data.** Each one is a `LevelSpec`: evidence, the editable settings (or terminal files and commands), pure `verify`/`check` rules, a `solution`, and a recap.
-- **373 tests.** Among other things, they prove that **every ticket starts broken and is solved by its intended fix**, that the town map and every room are fully reachable, and that saves survive corrupted data.
+- **489 tests.** Among other things, they prove that **every ticket starts broken and is solved by its intended fix**, that the town map and every room are fully reachable, that you can fish from every shore, and that saves survive corrupted data.
 
 <details>
 <summary><b>Project layout & adding a ticket</b></summary>
@@ -353,12 +375,12 @@ flowchart TB
 src/
   engine/     game loop, input, scene switching
   art/        pixels, characters (32-grid), scenery, backdrops, ticket diagrams
-  world/      town map, collision, TownScene
+  world/      town map, collision, TownScene, meadow pastimes (fishing, bugs, Letter Run, cat, fountain)
   levels/     catalog · IncidentScene · SpecScene · terminal engine
     content/  every ticket spec, by district (+ vignettes.ts diagrams)
     sims/     rules for the two hand-built tickets
   state/      progress, saves, avatar validation
-  ui/         dialogue, HUD, ticket list, avatar creator
+  ui/         dialogue, HUD, ticket list, journal, avatar creator
 docs/         design spec, screenshots
 ```
 
