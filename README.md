@@ -78,7 +78,7 @@ flowchart LR
 
 ## 🎣 Between tickets: Lantern Meadow
 
-Ninefold is a town to wander, not only a queue of tickets. East of the Watchtower, Lantern Meadow has things to do whenever you want a break, and each one slips in a small real-world idea.
+Ninefold is a town to wander, not only a queue of tickets. Around town, and in Lantern Meadow east of the Watchtower, there are things to do whenever you want a break, and most slip in a small real-world idea.
 
 | Activity | Where | How it plays |
 |---|---|---|
