@@ -86,7 +86,7 @@ Ninefold is a town to wander, not only a queue of tickets. East of the Watchtowe
 | **🦋 Bug catching** | The long grass | Swing your net. 5 bugs that each move their own way: the Heisenbug Moth vanishes while you move, the Off-by-one Beetle always hops one step away. |
 | **✉ Letter Run** | The red postbox by the Post Office | Deliver letters to four doors against the clock for a bronze, silver or gold time. |
 | **🐈 The town cat** | The square below Town Hall | Pet it. That's it. |
-| **⛲ Fountain** | The meadow | Toss a coin for an on-call wish ("May your deploys be boring"). |
+| **⛲ Fountain** | The town square | Toss a coin for an on-call wish ("May your deploys be boring"). |
 | **✦ Curios** | Hidden around town | 8 sparkles, each with a short story (the moth in the Harvard Mark II, the rubber duck). |
 
 Press <kbd>J</kbd> (or the **J · JOURNAL** button) to see your catches, your best Letter Run time and the curios you've found. The clock in the corner runs a day and night cycle, which is when the night-only fish and bugs come out.
