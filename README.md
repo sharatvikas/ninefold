@@ -398,7 +398,7 @@ To add a ticket: write a `LevelSpec` in `src/levels/content/<district>.ts`, add 
 
 <div align="center">
 
-Built by **[Sarat](https://github.com/sharatvikas)**, Staff SRE, to make learning reliability engineering hands-on and fun.
+Built by **[Sarat](https://github.com/sharatvikas)**, Principal Cloud Engineer (SRE + cloud), to make learning reliability engineering hands-on and fun.
 
 **[▶ Play Ninefold](https://sharatvikas.github.io/ninefold/)**
 
